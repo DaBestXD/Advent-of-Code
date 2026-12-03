@@ -3,3 +3,4 @@
 **/Puzzle_Inputs
 *.env
 **/AoC25
+.venv
