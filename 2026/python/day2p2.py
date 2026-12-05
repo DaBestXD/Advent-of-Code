@@ -1,6 +1,6 @@
 from pathlib import Path
 
-REAL = Path("../puzzle_inputs/day2.txt").read_text().rstrip()
+REAL = Path("./puzzle_inputs/day2.txt").read_text().rstrip()
 
 S1 = "vrvbvg"
 S2 = "groovyyoyo"

@@ -1,6 +1,6 @@
 from pathlib import Path
 
-REAL = Path("../puzzle_inputs/day2.txt").read_text().rstrip()
+REAL = Path("./puzzle_inputs/day2.txt").read_text().rstrip()
 
 S1 = "roygbv"
 S2 = "vbgyor"
@@ -62,5 +62,20 @@ def main() -> None:
     print(f"Sum: {sum}")
 
 
+def adin_solution() -> None:
+    pos, sum = 0, 0
+    for instruction in REAL:
+        num_int = MAPPING[instruction]
+        distance = 0
+        if num_int == pos:
+            sum += 6
+            continue
+        while pos != num_int:
+            pos = (pos + 1) % 6
+            distance += 1
+        sum += distance
+    print(sum)
+
+
 if __name__ == "__main__":
-    main()
+    adin_solution()
